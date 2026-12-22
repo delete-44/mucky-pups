@@ -1,221 +1,298 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
-<head>
-  <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="./assets/favicon.ico" />
 
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" href="./assets/favicon.ico">
+    <!-- HTML Meta Tags -->
+    <title>Mucky Pups</title>
+    <meta
+      name="description"
+      content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark"
+    />
 
-  <!-- HTML Meta Tags -->
-  <title>Mucky Pups</title>
-  <meta name="description"
-    content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark">
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://www.mucky-pups.uk/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mucky Pups" />
+    <meta
+      property="og:description"
+      content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark"
+    />
+    <meta
+      property="og:image"
+      content="https://www.mucky-pups.uk/assets/og-image.webp"
+    />
+    <meta
+      property="og:image:alt"
+      content="A pup in black, neoprene and chains, dances. The shot is candid, and the pup seems lost in the joy of the moment."
+    />
 
-  <!-- Facebook Meta Tags -->
-  <meta property="og:url" content="https://www.mucky-pups.uk/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Mucky Pups">
-  <meta property="og:description"
-    content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark">
-  <meta property="og:image" content="https://www.mucky-pups.uk/assets/og-image.webp">
-  <meta property="og:image:alt"
-    content="A pup in black, neoprene and chains, dances. The shot is candid, and the pup seems lost in the joy of the moment.">
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="twitter:domain" content="mucky-pups.uk" />
+    <meta property="twitter:url" content="https://www.mucky-pups.uk/" />
+    <meta name="twitter:title" content="Mucky Pups" />
+    <meta
+      name="twitter:description"
+      content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark"
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.mucky-pups.uk/assets/og-image.webp"
+    />
+    <meta
+      property="twitter:image:alt"
+      content="A pup in black, neoprene and chains, dances. The shot is candid, and the pup seems lost in the joy of the moment."
+    />
 
-  <!-- Twitter Meta Tags -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta property="twitter:domain" content="mucky-pups.uk">
-  <meta property="twitter:url" content="https://www.mucky-pups.uk/">
-  <meta name="twitter:title" content="Mucky Pups">
-  <meta name="twitter:description"
-    content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark">
-  <meta name="twitter:image" content="https://www.mucky-pups.uk/assets/og-image.webp">
-  <meta property="twitter:image:alt"
-    content="A pup in black, neoprene and chains, dances. The shot is candid, and the pup seems lost in the joy of the moment.">
+    <!-- Meta Tags Generated via https://www.opengraph.xyz -->
 
-  <!-- Meta Tags Generated via https://www.opengraph.xyz -->
+    <link
+      rel="preload"
+      as="image"
+      href="assets/logos/mucky-pups-textless.webp"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/logos/mucky-pups-textless-m.webp"
+    />
 
-  <link rel="preload" as="image" href="assets/logos/mucky-pups-textless.webp">
-  <link rel="preload" as="image" href="assets/logos/mucky-pups-textless-m.webp">
+    <link rel="preload" as="image" href="assets/hero.webp" />
+    <link rel="preload" as="image" href="assets/hero-m.webp" />
 
-  <link rel="preload" as="image" href="assets/hero.webp">
-  <link rel="preload" as="image" href="assets/hero-m.webp">
+    <link rel="preload" href="./main.css" as="style" />
 
-  <link rel="preload" href="./main.css" as="style" />
-
-  <!-- Inline critical styles - set the background colour to prevent flashing when switching pages, -->
-  <!-- Leave a spacer of size `nav-height` to prevent UI jumping when nav bar loads -->
-  <!-- Layout the hero image, container, and date so that renders immediately -->
-  <style>
-    html,
-    body {
-      background: var(--bg);
-      min-height: 100%;
-    }
-
-    global-navigation {
-      display: block;
-      height: var(--nav-height);
-      background: transparent;
-      box-sizing: border-box;
-    }
-
-    .hero-img-container {
-      width: 100%;
-      height: calc(100svh - var(--nav-height));
-      position: relative;
-    }
-
-    .hero-img-container img {
-      width: 100%;
-      height: calc(100svh - var(--nav-height));
-      aspect-ratio: 1 / 3;
-      object-fit: cover;
-      object-position: center center;
-      border-bottom: 10px solid var(--brand-black);
-    }
-
-    @media screen and (min-width: 750px) {
-      .hero-img-container img {
-        aspect-ratio: 4 / 3;
+    <!-- Inline critical styles - set the background colour to prevent flashing when switching pages, -->
+    <!-- Leave a spacer of size `nav-height` to prevent UI jumping when nav bar loads -->
+    <!-- Layout the hero image, container, and date so that renders immediately -->
+    <style>
+      html,
+      body {
+        background: var(--bg);
+        min-height: 100%;
       }
-    }
 
-    .hero-date-container {
-      background-color: rgba(0, 0, 0, 0.6);
-      padding: var(--spacing-m);
-      border-radius: 5px;
-      position: absolute;
-      right: var(--spacing-xl);
-      bottom: var(--spacing-xl);
-    }
+      global-navigation {
+        display: block;
+        height: var(--nav-height);
+        background: transparent;
+        box-sizing: border-box;
+      }
 
-    .hero-date-container>.hero-date-prefix {
-      text-transform: capitalize;
-      color: var(--brand-white);
-    }
+      .hero-img-container {
+        width: 100%;
+        height: calc(100svh - var(--nav-height));
+        position: relative;
+      }
 
-    .hero-date-container>.hero-date {
-      color: var(--brand-white);
-      font-size: var(--font-size-hero);
-      margin: 0;
-      line-height: 1;
-    }
-  </style>
+      .hero-img-container img {
+        width: 100%;
+        height: calc(100svh - var(--nav-height));
+        aspect-ratio: 1 / 3;
+        object-fit: cover;
+        object-position: center center;
+        border-bottom: 10px solid var(--brand-black);
+      }
 
-  <link rel="stylesheet" href="./main.css">
-</head>
+      @media screen and (min-width: 750px) {
+        .hero-img-container img {
+          aspect-ratio: 4 / 3;
+        }
+      }
 
-<body>
-  <global-navigation></global-navigation>
+      .hero-date-container {
+        background-color: rgba(0, 0, 0, 0.6);
+        padding: var(--spacing-m);
+        border-radius: 5px;
+        position: absolute;
+        right: var(--spacing-xl);
+        bottom: var(--spacing-xl);
+      }
 
-  <div class="hero-img-container">
-    <section class="hero-date-container">
-      <small class="hero-date-prefix">Next event:</small>
-      <p class="hero-date">06/12</p>
-      <small class="hero-date-prefix">15:00-20:30 &middot; £10 Cash OTD</small>
-    </section>
+      .hero-date-container > .hero-date-prefix {
+        text-transform: capitalize;
+        color: var(--brand-white);
+      }
 
-    <!-- Inline hero image so it is discoverable from the HTML -->
-    <picture>
-      <source media="(max-width: 750px)" srcset="/assets/hero-m.webp">
-      <source media="(min-width: 601px)" srcset="/assets/hero.webp">
-      <img aria-hidden="true" loading="eager" decoding="async" src="/assets/placeholder.webp"
-        alt="A pup in black, neoprene and chains, dances. The shot is candid, and the pup seems lost in the joy of the moment."
-        width="2061px" height="1452px" fetchpriority="high">
-    </picture>
-  </div>
+      .hero-date-container > .hero-date {
+        color: var(--brand-white);
+        font-size: var(--font-size-hero);
+        margin: 0;
+        line-height: 1;
+      }
+    </style>
 
-  <main>
-    <section>
-      <h1 id="about">About</h1>
+    <link rel="stylesheet" href="./main.css" />
+  </head>
 
-      <div class="display-grid">
-        <div class="grid-cols-12 md:grid-cols-8">
-          <p>Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND, & disabled run - no assholes allowed.
-          </p>
+  <body>
+    <global-navigation></global-navigation>
 
-          <p>The event is open to guests of any experience; for your first fetish event or your thousandth, we
-            have space for you. The team work hard to maintain a welcoming, inclusive, and friendly atmosphere.</p>
+    <div class="hero-img-container">
+      <section class="hero-date-container">
+        <small class="hero-date-prefix">Next event:</small>
+        <p class="hero-date">06/12</p>
+        <small class="hero-date-prefix"
+          >15:00-20:30 &middot; £10 Cash OTD</small
+        >
+      </section>
 
-          <p>Events are <strong>member-only</strong>. Details will be emailed to members after sign up; this process can
-            take a few days, so don't panic if you don't see an email right away.</p>
+      <!-- Inline hero image so it is discoverable from the HTML -->
+      <picture>
+        <source media="(max-width: 750px)" srcset="/assets/hero-m.webp" />
+        <source media="(min-width: 601px)" srcset="/assets/hero.webp" />
+        <img
+          aria-hidden="true"
+          loading="eager"
+          decoding="async"
+          src="/assets/placeholder.webp"
+          alt="A pup in black, neoprene and chains, dances. The shot is candid, and the pup seems lost in the joy of the moment."
+          width="2061px"
+          height="1452px"
+          fetchpriority="high"
+        />
+      </picture>
+    </div>
 
-          <p>Events typically run every three months. Keep an eye on our socials for details.</p>
-        </div>
+    <main>
+      <section>
+        <h1 id="about">About</h1>
 
+        <div class="display-grid">
+          <div class="grid-cols-12 md:grid-cols-8">
+            <p>
+              Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer,
+              ND, & disabled run - no assholes allowed.
+            </p>
 
-        <figure class="grid-cols-12 md:grid-cols-4">
-          <!-- Admins get a subgrid that renders the same on small & large screens -->
-          <div class="display-grid">
-            <div class="grid-cols-6">
-              <image-loader base-resource="/assets/admins/puzzle"
-                alt="Puzzle, the leather-clad african wild dog pup, posing in front of a colourful, cheery background."></image-loader>
-            </div>
-            <div class="grid-cols-6">
-              <image-loader base-resource="/assets/admins/rotten"
-                alt="Rotten, the skulldog dad of the team claws at the camera in front of his shelves of curios."></image-loader>
-            </div>
+            <p>
+              The event is open to guests of any experience; for your first
+              fetish event or your thousandth, we have space for you. The team
+              work hard to maintain a welcoming, inclusive, and friendly
+              atmosphere.
+            </p>
+
+            <p>
+              Events are <strong>member-only</strong>. Details will be emailed
+              to members after sign up; this process can take a few days, so
+              don't panic if you don't see an email right away.
+            </p>
+
+            <p>
+              Events typically run every three months. Keep an eye on our
+              socials for details.
+            </p>
           </div>
-          <figcaption>(some of) the Mucky Pups staff!</figcaption>
-        </figure>
-      </div>
-    </section>
 
-    <section>
-      <h2 id="contact">Contact</h2>
-
-      <div class="display-grid">
-        <div class="grid-cols-12 md:grid-cols-8">
-          <p>Email us at <a href="mailto:muckypupsbriz@gmail.com">muckypupsbriz@gmail.com</a>.</p>
-          <p>Or contact admins <a href="https://t.me/puzzlepup">@PuzzlePup</a> or <a
-              href="https://t.me/twitchycryptid">@twitchycryptid</a> on Telegram.</p>
+          <figure class="grid-cols-12 md:grid-cols-4">
+            <!-- Admins get a subgrid that renders the same on small & large screens -->
+            <div class="display-grid">
+              <div class="grid-cols-6">
+                <image-loader
+                  base-resource="/assets/admins/puzzle"
+                  alt="Puzzle, the leather-clad african wild dog pup, posing in front of a colourful, cheery background."
+                ></image-loader>
+              </div>
+              <div class="grid-cols-6">
+                <image-loader
+                  base-resource="/assets/admins/rotten"
+                  alt="Rotten, the skulldog dad of the team claws at the camera in front of his shelves of curios."
+                ></image-loader>
+              </div>
+            </div>
+            <figcaption>(some of) the Mucky Pups staff!</figcaption>
+          </figure>
         </div>
+      </section>
 
-        <div class="grid-cols-12 md:grid-cols-4 display-inline-flex align-items-center gap-m">
-          <a href="https://t.me/+oa_0PsxUuXI4OGRk" class="social-link">
-            <img src="assets/logos/telegram.svg" alt="" width="48px" height="48px">
+      <section>
+        <h2 id="contact">Contact</h2>
 
-            Telegram
-          </a>
-          <a href="https://muckypups.bsky.social" class="social-link">
-            <img src="assets/logos/bsky.svg" alt="" width="54px" height="48px">
+        <div class="display-grid">
+          <div class="grid-cols-12 md:grid-cols-8">
+            <p>
+              Email us at
+              <a href="mailto:muckypupsbriz@gmail.com"
+                >muckypupsbriz@gmail.com</a
+              >.
+            </p>
+            <p>
+              Or contact admins
+              <a href="https://t.me/puzzlepup">@PuzzlePup</a> or
+              <a href="https://t.me/twitchycryptid">@twitchycryptid</a> on
+              Telegram.
+            </p>
+          </div>
 
-            Bluesky
-          </a>
+          <div
+            class="grid-cols-12 md:grid-cols-4 display-inline-flex align-items-center gap-m"
+          >
+            <a href="https://t.me/+oa_0PsxUuXI4OGRk" class="social-link">
+              <img
+                src="assets/logos/telegram.svg"
+                alt=""
+                width="48px"
+                height="48px"
+              />
+
+              Telegram
+            </a>
+            <a href="https://muckypups.bsky.social" class="social-link">
+              <img
+                src="assets/logos/bsky.svg"
+                alt=""
+                width="54px"
+                height="48px"
+              />
+
+              Bluesky
+            </a>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section>
-      <h2 id="dress-code">Dress Code</h2>
-      <p>Whatever you're comfortable in! Fetish gear encouraged (pup hoods, rubber, leather etc), fursuits welcome. No
-        bums, balls or cooch. Footwear required at all times.</p>
+      <section>
+        <h2 id="dress-code">Dress Code</h2>
+        <p>
+          Whatever you're comfortable in! Fetish gear encouraged (pup hoods,
+          rubber, leather etc), fursuits welcome. No bums, balls or cooch.
+          Footwear required at all times.
+        </p>
 
-      <p>
-        Please note: due to venue requirements, we ask attendees to wear street friendly clothing if going outside. For
-        example, popping a t-shirt or a hoodie on, and removing hoods. This is to keep everybody safe and comfortable,
-        if you are unsure about anything on the day please ask a staff member!</p>
-    </section>
+        <p>
+          Please note: due to venue requirements, we ask attendees to wear
+          street friendly clothing if going outside. For example, popping a
+          t-shirt or a hoodie on, and removing hoods. This is to keep everybody
+          safe and comfortable, if you are unsure about anything on the day
+          please ask a staff member!
+        </p>
+      </section>
 
-    <section>
-      <h2 id="sexual-health-is-cool">Sexual Health Is Cool</h2>
+      <section>
+        <h2 id="sexual-health-is-cool">Sexual Health Is Cool</h2>
 
-      <p>Being honest about your sexual health status is important, as is testing regularly if you are planning to
-        meet and play with people. Mucky Pups will be making donations to <a
-          href="https://www.brigstowe.org/">Brigstowe</a>, and
-        will have people from the charity attending events for outreach. Your sexual health is your responsibility,
-        and what you do is ultimately up to you, but we highly encourage taking steps to stay safe. If you have any
-        questions, feel free to ask a staff member!</p>
-    </section>
-  </main>
+        <p>
+          Being honest about your sexual health status is important, as is
+          testing regularly if you are planning to meet and play with people.
+          Mucky Pups will be making donations to
+          <a href="https://www.brigstowe.org/">Brigstowe</a>, and will have
+          people from the charity attending events for outreach. Your sexual
+          health is your responsibility, and what you do is ultimately up to
+          you, but we highly encourage taking steps to stay safe. If you have
+          any questions, feel free to ask a staff member!
+        </p>
+      </section>
+    </main>
 
-  <global-footer></global-footer>
+    <global-footer></global-footer>
 
-  <script src="./components/GlobalNavigation.js" async defer></script>
-  <script src="./components/GlobalFooter.js" async defer></script>
-  <script src="./components/ImageLoader.js" async defer></script>
-</body>
-
+    <script src="./components/GlobalNavigation.js" async defer></script>
+    <script src="./components/GlobalFooter.js" async defer></script>
+    <script src="./components/ImageLoader.js" async defer></script>
+  </body>
 </html>
