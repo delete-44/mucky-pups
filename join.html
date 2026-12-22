@@ -1,109 +1,153 @@
-<!DOCTYPE html>
+<!doctype html>
 <!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
 <!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
 <!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
 <!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-<head>
-  <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link
+      rel="preload"
+      as="image"
+      href="assets/logos/mucky-pups-textless.webp"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/logos/mucky-pups-textless-m.webp"
+    />
+    <link rel="preload" href="./main.css" as="style" />
 
-  <link rel="preload" as="image" href="assets/logos/mucky-pups-textless.webp">
-  <link rel="preload" as="image" href="assets/logos/mucky-pups-textless-m.webp">
-  <link rel="preload" href="./main.css" as="style" />
+    <link rel="icon" href="./assets/favicon.ico" />
 
-  <link rel="icon" href="./assets/favicon.ico">
+    <!-- HTML Meta Tags -->
+    <title>Mucky Pups &middot; Join</title>
+    <meta
+      name="description"
+      content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark"
+    />
 
-  <!-- HTML Meta Tags -->
-  <title>Mucky Pups &middot; Join</title>
-  <meta name="description"
-    content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark">
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://www.mucky-pups.uk/join" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mucky Pups &middot; Join" />
+    <meta
+      property="og:description"
+      content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark"
+    />
+    <meta
+      property="og:image"
+      content="https://www.mucky-pups.uk/assets/og-image.webp"
+    />
 
-  <!-- Facebook Meta Tags -->
-  <meta property="og:url" content="https://www.mucky-pups.uk/join">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Mucky Pups &middot; Join">
-  <meta property="og:description"
-    content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark">
-  <meta property="og:image" content="https://www.mucky-pups.uk/assets/og-image.webp">
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="twitter:domain" content="mucky-pups.uk" />
+    <meta property="twitter:url" content="https://www.mucky-pups.uk/join" />
+    <meta name="twitter:title" content="Mucky Pups &middot; Join" />
+    <meta
+      name="twitter:description"
+      content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark"
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.mucky-pups.uk/assets/og-image.webp"
+    />
 
-  <!-- Twitter Meta Tags -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta property="twitter:domain" content="mucky-pups.uk">
-  <meta property="twitter:url" content="https://www.mucky-pups.uk/join">
-  <meta name="twitter:title" content="Mucky Pups &middot; Join">
-  <meta name="twitter:description"
-    content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark">
-  <meta name="twitter:image" content="https://www.mucky-pups.uk/assets/og-image.webp">
+    <!-- Meta Tags Generated via https://www.opengraph.xyz -->
 
-  <!-- Meta Tags Generated via https://www.opengraph.xyz -->
+    <!-- Inline critical styles - set the background colour to prevent flashing when switching pages, -->
+    <!-- Leave a spacer of size `nav-height` to prevent UI jumping when nav bar loads -->
+    <style>
+      html,
+      body {
+        background: var(--bg);
+        min-height: 100%;
+      }
 
-  <!-- Inline critical styles - set the background colour to prevent flashing when switching pages, -->
-  <!-- Leave a spacer of size `nav-height` to prevent UI jumping when nav bar loads -->
-  <style>
-    html,
-    body {
-      background: var(--bg);
-      min-height: 100%;
-    }
+      global-navigation {
+        display: block;
+        height: var(--nav-height);
+        background: transparent;
+        box-sizing: border-box;
+      }
+    </style>
 
-    global-navigation {
-      display: block;
-      height: var(--nav-height);
-      background: transparent;
-      box-sizing: border-box;
-    }
-  </style>
+    <link rel="stylesheet" href="./main.css" />
+  </head>
 
-  <link rel="stylesheet" href="./main.css">
-</head>
+  <body>
+    <global-navigation></global-navigation>
 
-<body>
-  <global-navigation></global-navigation>
+    <main>
+      <section>
+        <h1>Become a Member</h1>
 
-  <main>
-    <section>
-      <h1>Become a Member</h1>
+        <div class="display-grid">
+          <div class="grid-cols-12 md:grid-cols-8">
+            <p>
+              Mucky Pups is a <strong>members-only</strong> event. Membership is
+              free, but events are ticketed.
+            </p>
+            <p>
+              Please ensure you have read our
+              <a href="/#dress-code">Dress Code</a> &amp;
+              <a href="/conduct">Code of Conduct</a> before joining.
+            </p>
+            <p>
+              Not sure? Meet the dogs first by joining our
+              <a href="https://t.me/+oa_0PsxUuXI4OGRk">Telegram Chat</a>.
+            </p>
 
-      <div class="display-grid">
-        <div class="grid-cols-12 md:grid-cols-8">
-          <p>Mucky Pups is a <strong>members-only</strong> event. Membership is free, but events are ticketed.</p>
-          <p>Please ensure you have read our <a href="/#dress-code">Dress Code</a> &amp; <a href="/conduct">Code of
-              Conduct</a> before joining.</p>
-          <p>Not sure? Meet the dogs first by joining our <a href="https://t.me/+oa_0PsxUuXI4OGRk">Telegram Chat</a>.
-          </p>
+            <a
+              href="https://forms.gle/ZDoNDX7S9z6RHTNn6"
+              class="font-size-xl"
+              target="_blank"
+              rel="norefer noopener"
+              >Membership form
+              <!-- Src: https://lucide.dev/icons/square-arrow-out-up-right -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-square-arrow-out-up-right-icon lucide-square-arrow-out-up-right"
+              >
+                <title>Opens in new tab</title>
+                <path
+                  d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"
+                />
+                <path d="m21 3-9 9" />
+                <path d="M15 3h6v6" />
+              </svg>
+            </a>
+          </div>
 
-          <a href="https://forms.gle/ZDoNDX7S9z6RHTNn6" class="font-size-xl" target="_blank"
-            rel="norefer noopener">Membership form
-            <!-- Src: https://lucide.dev/icons/square-arrow-out-up-right -->
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-              class="lucide lucide-square-arrow-out-up-right-icon lucide-square-arrow-out-up-right">
-              <title>Opens in new tab</title>
-              <path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6" />
-              <path d="m21 3-9 9" />
-              <path d="M15 3h6v6" />
-            </svg>
-          </a>
+          <figure class="grid-cols-12 md:grid-cols-4">
+            <image-loader
+              base-resource="/assets/2026-06-07/3"
+              loading="eager"
+              alt="A pastel pup locks eyes with the camera through a crowd of leather straps."
+            ></image-loader>
+
+            <figcaption>The muckiest dogs in town</figcaption>
+          </figure>
         </div>
+      </section>
+    </main>
 
-        <figure class="grid-cols-12 md:grid-cols-4">
-          <image-loader base-resource="/assets/jun-2026/3" loading="eager"
-            alt="A pastel pup locks eyes with the camera through a crowd of leather straps."></image-loader>
+    <global-footer></global-footer>
 
-          <figcaption>The muckiest dogs in town</figcaption>
-        </figure>
-      </div>
-    </section>
-  </main>
-
-  <global-footer></global-footer>
-
-  <script src="./components/GlobalFooter.js" async defer></script>
-  <script src="./components/GlobalNavigation.js" async defer></script>
-  <script src="./components/ImageLoader.js" async defer></script>
-</body>
-
+    <script src="./components/GlobalFooter.js" async defer></script>
+    <script src="./components/GlobalNavigation.js" async defer></script>
+    <script src="./components/ImageLoader.js" async defer></script>
+  </body>
 </html>

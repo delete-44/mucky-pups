@@ -1,154 +1,229 @@
-<!DOCTYPE html>
+<!doctype html>
 <!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
 <!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
 <!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
 <!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-<head>
-  <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link
+      rel="preload"
+      as="image"
+      href="assets/logos/mucky-pups-textless.webp"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/logos/mucky-pups-textless-m.webp"
+    />
+    <link rel="preload" href="./main.css" as="style" />
 
-  <link rel="preload" as="image" href="assets/logos/mucky-pups-textless.webp">
-  <link rel="preload" as="image" href="assets/logos/mucky-pups-textless-m.webp">
-  <link rel="preload" href="./main.css" as="style" />
+    <link rel="icon" href="./assets/favicon.ico" />
 
-  <link rel="icon" href="./assets/favicon.ico">
+    <!-- HTML Meta Tags -->
+    <title>Mucky Pups &middot; Gallery</title>
+    <meta
+      name="description"
+      content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark"
+    />
 
-  <!-- HTML Meta Tags -->
-  <title>Mucky Pups &middot; Gallery</title>
-  <meta name="description"
-    content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark">
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://www.mucky-pups.uk/gallery" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mucky Pups &middot; Gallery" />
+    <meta
+      property="og:description"
+      content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark"
+    />
+    <meta
+      property="og:image"
+      content="https://www.mucky-pups.uk/assets/og-image.webp"
+    />
 
-  <!-- Facebook Meta Tags -->
-  <meta property="og:url" content="https://www.mucky-pups.uk/gallery">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Mucky Pups &middot; Gallery">
-  <meta property="og:description"
-    content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark">
-  <meta property="og:image" content="https://www.mucky-pups.uk/assets/og-image.webp">
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="twitter:domain" content="mucky-pups.uk" />
+    <meta property="twitter:url" content="https://www.mucky-pups.uk/gallery" />
+    <meta name="twitter:title" content="Mucky Pups &middot; Gallery" />
+    <meta
+      name="twitter:description"
+      content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark"
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.mucky-pups.uk/assets/og-image.webp"
+    />
 
-  <!-- Twitter Meta Tags -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta property="twitter:domain" content="mucky-pups.uk">
-  <meta property="twitter:url" content="https://www.mucky-pups.uk/gallery">
-  <meta name="twitter:title" content="Mucky Pups &middot; Gallery">
-  <meta name="twitter:description"
-    content="Mucky Pups is an 18+ petplay social based in Bristol, UK. Queer, ND & disabled run - No assholes allowed. Woof woof bark bark">
-  <meta name="twitter:image" content="https://www.mucky-pups.uk/assets/og-image.webp">
+    <!-- Meta Tags Generated via https://www.opengraph.xyz -->
 
-  <!-- Meta Tags Generated via https://www.opengraph.xyz -->
+    <!-- Inline critical styles - set the background colour to prevent flashing when switching pages, -->
+    <!-- Leave a spacer of size `nav-height` to prevent UI jumping when nav bar loads -->
+    <style>
+      html,
+      body {
+        background: var(--bg);
+        min-height: 100%;
+      }
 
-  <!-- Inline critical styles - set the background colour to prevent flashing when switching pages, -->
-  <!-- Leave a spacer of size `nav-height` to prevent UI jumping when nav bar loads -->
-  <style>
-    html,
-    body {
-      background: var(--bg);
-      min-height: 100%;
-    }
+      global-navigation {
+        display: block;
+        height: var(--nav-height);
+        background: transparent;
+        box-sizing: border-box;
+      }
+    </style>
 
-    global-navigation {
-      display: block;
-      height: var(--nav-height);
-      background: transparent;
-      box-sizing: border-box;
-    }
-  </style>
+    <link rel="stylesheet" href="./main.css" />
+  </head>
 
-  <link rel="stylesheet" href="./main.css">
-</head>
+  <body>
+    <global-navigation></global-navigation>
 
-<body>
-  <global-navigation></global-navigation>
+    <main>
+      <section>
+        <h1>Gallery</h1>
 
-  <main>
-    <section>
-      <h1>Gallery</h1>
+        <p>
+          See a selection of photos from our recent events here. For more, come
+          join us on <a href="https://t.me/+oa_0PsxUuXI4OGRk">Telegram</a> &lt;3
+        </p>
 
-      <p>See a selection of photos from our recent events here. For more, come join us on <a
-          href="https://t.me/+oa_0PsxUuXI4OGRk">Telegram</a> &lt;3</p>
+        <h2>June 2026</h2>
 
-      <h2>June 2026</h2>
+        <small>Event Photographer: Rutan</small>
 
-      <small>Event Photographer: Rutan</small>
+        <section class="display-grid gap-m">
+          <div class="grid-cols-12 md:grid-cols-4">
+            <image-loader
+              base-resource="/assets/2026-06-07/1"
+              loading="eager"
+              alt="A vibrant, neon pup glowing in the dark club."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2026-06-07/2"
+              loading="eager"
+              alt="A skulldog pup playfully posing for the camera."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2026-06-07/10"
+              loading="eager"
+              alt="An intimate close-up of the taut leash clipped to the straitjacket of a pup."
+            ></image-loader>
+          </div>
 
-      <section class="display-grid gap-m">
-        <div class="grid-cols-12 md:grid-cols-4">
-          <image-loader base-resource="/assets/jun-2026/1" loading="eager"
-            alt="A vibrant, neon pup glowing in the dark club."></image-loader>
-          <image-loader base-resource="/assets/jun-2026/2" loading="eager"
-            alt="A skulldog pup playfully posing for the camera."></image-loader>
-          <image-loader base-resource="/assets/jun-2026/10" loading="eager"
-            alt="An intimate close-up of the taut leash clipped to the straitjacket of a pup."></image-loader>
-        </div>
+          <div class="grid-cols-12 md:grid-cols-4">
+            <image-loader
+              base-resource="/assets/2026-06-07/3"
+              loading="eager"
+              alt="A pastel pup locks eyes with the camera through a crowd of leather straps."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2026-06-07/4"
+              loading="eager"
+              alt="Two pups, orange and pink respectively, furry and fleshy respectively, pose playfully for the camera."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2026-06-07/5"
+              loading="eager"
+              alt="A fursuiter dances in the middle of the club floor."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2026-06-07/6"
+              loading="eager"
+              alt="A group of pups pose for the camera, shining under neon lights."
+            ></image-loader>
+          </div>
 
-        <div class="grid-cols-12 md:grid-cols-4">
-          <image-loader base-resource="/assets/jun-2026/3" loading="eager"
-            alt="A pastel pup locks eyes with the camera through a crowd of leather straps."></image-loader>
-          <image-loader base-resource="/assets/jun-2026/4" loading="eager"
-            alt="Two pups, orange and pink respectively, furry and fleshy respectively, pose playfully for the camera."></image-loader>
-          <image-loader base-resource="/assets/jun-2026/5" loading="eager"
-            alt="A fursuiter dances in the middle of the club floor."></image-loader>
-          <image-loader base-resource="/assets/jun-2026/6" loading="eager"
-            alt="A group of pups pose for the camera, shining under neon lights."></image-loader>
-        </div>
+          <div class="grid-cols-12 md:grid-cols-4">
+            <image-loader
+              base-resource="/assets/2026-06-07/7"
+              loading="eager"
+              alt="A distinguished-looking pup in otherwise civilian clothes."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2026-06-07/8"
+              loading="eager"
+              alt="A shiny, sparkling pup enrobed in latext and straps and chains."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2026-06-07/9"
+              loading="eager"
+              alt="A candid shot of two pups drinking and chatting."
+            ></image-loader>
+          </div>
+        </section>
 
-        <div class="grid-cols-12 md:grid-cols-4">
-          <image-loader base-resource="/assets/jun-2026/7" loading="eager"
-            alt="A distinguished-looking pup in otherwise civilian clothes."></image-loader>
-          <image-loader base-resource="/assets/jun-2026/8" loading="eager"
-            alt="A shiny, sparkling pup enrobed in latext and straps and chains."></image-loader>
-          <image-loader base-resource="/assets/jun-2026/9" loading="eager"
-            alt="A candid shot of two pups drinking and chatting."></image-loader>
-        </div>
+        <h2>December 2025</h2>
+
+        <small
+          >Event Photographer:
+          <a href="https://t.me/PupRayne">@PupRayne</a></small
+        >
+
+        <section class="display-grid gap-m">
+          <div class="grid-cols-12 md:grid-cols-4">
+            <image-loader
+              base-resource="/assets/2025-12-06/1"
+              alt="A latex pup wrapped in straps, chains, and a rainbow bandana poses in front of a colourful backdrop."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2025-12-06/2"
+              alt="A pink & grey pup outside, casually smiling for the camera."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2025-12-06/10"
+              alt="A headshot of a monochrome pup in latex and a neon collar."
+            ></image-loader>
+          </div>
+
+          <div class="grid-cols-12 md:grid-cols-4">
+            <image-loader
+              base-resource="/assets/2025-12-06/3"
+              alt="A blue latex pup, made shinier by the LED headband emitting the image of an ASCII penis"
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2025-12-06/4"
+              alt="Two pups, latex & leather respectively, cuddle intimately and beam for the camera."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2025-12-06/5"
+              alt="A green & blue pups sit comfortably on play mats, smiling for the camera."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2025-12-06/6"
+              alt="A red pup dressed in pastels and rainbows poses in a 'beg' position for the camera."
+            ></image-loader>
+          </div>
+
+          <div class="grid-cols-12 md:grid-cols-4">
+            <image-loader
+              base-resource="/assets/2025-12-06/7"
+              alt="A candid shot of a guest in pastels with pink leather accoutrements."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2025-12-06/8"
+              alt="Two fursuiters pose for the camera - one is making a peace sign."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2025-12-06/9"
+              alt="A pup (black, beige, leather) being carried bridal style by another (red, gold, plaid)."
+            ></image-loader>
+            <image-loader
+              base-resource="/assets/2025-12-06/11"
+              alt="A blue latex pup throws signs at the camera."
+            ></image-loader>
+          </div>
+        </section>
       </section>
+    </main>
 
-      <h2>December 2025</h2>
+    <global-footer></global-footer>
 
-      <small>Event Photographer: <a href="https://t.me/PupRayne">@PupRayne</a></small>
-
-      <section class="display-grid gap-m">
-        <div class="grid-cols-12 md:grid-cols-4">
-          <image-loader base-resource="/assets/dec-2025/1"
-            alt="A latex pup wrapped in straps, chains, and a rainbow bandana poses in front of a colourful backdrop."></image-loader>
-          <image-loader base-resource="/assets/dec-2025/2"
-            alt="A pink & grey pup outside, casually smiling for the camera."></image-loader>
-          <image-loader base-resource="/assets/dec-2025/10"
-            alt="A headshot of a monochrome pup in latex and a neon collar."></image-loader>
-        </div>
-
-        <div class="grid-cols-12 md:grid-cols-4">
-          <image-loader base-resource="/assets/dec-2025/3"
-            alt="A blue latex pup, made shinier by the LED headband emitting the image of an ASCII penis"></image-loader>
-          <image-loader base-resource="/assets/dec-2025/4"
-            alt="Two pups, latex & leather respectively, cuddle intimately and beam for the camera."></image-loader>
-          <image-loader base-resource="/assets/dec-2025/5"
-            alt="A green & blue pups sit comfortably on play mats, smiling for the camera."></image-loader>
-          <image-loader base-resource="/assets/dec-2025/6"
-            alt="A red pup dressed in pastels and rainbows poses in a 'beg' position for the camera."></image-loader>
-        </div>
-
-        <div class="grid-cols-12 md:grid-cols-4">
-          <image-loader base-resource="/assets/dec-2025/7"
-            alt="A candid shot of a guest in pastels with pink leather accoutrements."></image-loader>
-          <image-loader base-resource="/assets/dec-2025/8"
-            alt="Two fursuiters pose for the camera - one is making a peace sign."></image-loader>
-          <image-loader base-resource="/assets/dec-2025/9"
-            alt="A pup (black, beige, leather) being carried bridal style by another (red, gold, plaid)."></image-loader>
-          <image-loader base-resource="/assets/dec-2025/11"
-            alt="A blue latex pup throws signs at the camera."></image-loader>
-        </div>
-      </section>
-    </section>
-  </main>
-
-  <global-footer></global-footer>
-
-  <script src="./components/GlobalFooter.js" async defer></script>
-  <script src="./components/GlobalNavigation.js" async defer></script>
-  <script src="./components/ImageLoader.js" async defer></script>
-</body>
-
+    <script src="./components/GlobalFooter.js" async defer></script>
+    <script src="./components/GlobalNavigation.js" async defer></script>
+    <script src="./components/ImageLoader.js" async defer></script>
+  </body>
 </html>
