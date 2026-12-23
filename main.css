@@ -318,6 +318,10 @@ footer {
   grid-column: span 12;
 }
 
+.grid-rows-2 {
+  grid-row: span 2;
+}
+
 /* Placeholder */
 .placeholder-img {
   background-color: var(--brand-white);
