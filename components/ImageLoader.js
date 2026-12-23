@@ -30,7 +30,7 @@
  * @description
  * Renders a `<picture>` element with:
  * - Mobile variant (max-width: 750px): `{base-resource}-m.webp`
- * - Desktop variant (min-width: 601px): `{base-resource}.webp`
+ * - Desktop variant (min-width: 751px): `{base-resource}.webp`
  * - Fallback: `/assets/placeholder.webp`
  */
 class ImageLoader extends HTMLElement {
@@ -56,7 +56,7 @@ class ImageLoader extends HTMLElement {
         <!-- Mobile Image -->
         <source media="(max-width: 750px)" srcset="${baseResource}-m.webp">
         <!-- Desktop Image -->
-        <source media="(min-width: 601px)" srcset="${baseResource}.webp">
+        <source media="(min-width: 751px)" srcset="${baseResource}.webp">
         <!-- Fallback Image -->
         <img aria-hidden="true" loading="${loading}" decoding="async"
           src="/assets/placeholder.webp"

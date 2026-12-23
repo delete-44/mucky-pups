@@ -36,13 +36,13 @@
 
   <!-- Meta Tags Generated via https://www.opengraph.xyz -->
 
-  <link rel="preload" as="image" href="assets/logos/mucky-pups-textless.webp">
-  <link rel="preload" as="image" href="assets/logos/mucky-pups-textless-m.webp">
+  <link rel="preload" as="image" href="assets/logos/mucky-pups-textless.webp" media="(min-width: 751px)" />
+  <link rel="preload" as="image" href="assets/logos/mucky-pups-textless-m.webp" media="(max-width: 750px)" />
 
-  <link rel="preload" as="image" href="assets/hero.webp">
-  <link rel="preload" as="image" href="assets/hero-m.webp">
+  <link rel="preload" as="image" href="assets/hero.webp" media="(min-width: 751px)" />
+  <link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width: 750px)" />
 
-  <link rel="preload" href="./main.css" as="style" />
+  <link rel="stylesheet" href="main.css" />
 
   <!-- Inline critical styles - set the background colour to prevent flashing when switching pages, -->
   <!-- Leave a spacer of size `nav-height` to prevent UI jumping when nav bar loads -->
@@ -120,7 +120,7 @@
     <!-- Inline hero image so it is discoverable from the HTML -->
     <picture>
       <source media="(max-width: 750px)" srcset="/assets/hero-m.webp">
-      <source media="(min-width: 601px)" srcset="/assets/hero.webp">
+      <source media="(min-width: 751px)" srcset="/assets/hero.webp">
       <img aria-hidden="true" loading="eager" decoding="async" src="/assets/placeholder.webp"
         alt="A pup in black, neoprene and chains, dances. The shot is candid, and the pup seems lost in the joy of the moment."
         width="2061px" height="1452px" fetchpriority="high">
